@@ -75,3 +75,7 @@ Hver økt har oversikt, `leksjon.html`, `oppgaver.html`, øvings-PDF, forklart H
 Timeformen for dette hovedtemaet er 20 minutter felles forklaring, 5 minutter pause, 20 minutter elevoppgaver, 10 minutter gjennomgang med forklaring og 5 minutter oppsummering. Vanligvis er oppgave 1–4 grunnoppgaver og 5–6 ekstra. Likningsøkten er utvidet med enkle andregradslikninger, 10 eksempler og 20 øvingsoppgaver; prioriter oppgave 3 og 7–9 i økten. Øvrige oppgaver og den utvidede egenkontrollen er til støtte og senere repetisjon. Egenkontrollen brukes separat ved behov. Denne timeformen gjelder terminøvingen; algebraressursene beholder sin tidligere struktur.
 
 Alle øktsider bruker felles navigasjon, begrepsbank og fullskjerm. Figurer er lokale SVG-er; de samme vektordataene brukes til PDF. Ingen eksterne biblioteker kreves i elevens nettleser.
+
+## Blandet øving fram til jul
+
+Hovedtemaet `blandet-oving/index.html` inneholder fem blandede sett, to mestringssjekker og målrettet øving. Hver ressurs har `index.html` med oppgavene, `fasit.html` med åpnefelt og forklarte svar, samt `oppgaver.pdf` og `fasit.pdf`. Oppgaver og fasiter er frigitt etter lærerens uttrykkelige bestilling. Kilder: `verktøy/juleoving/innhold.py`, `bygg.py` (PDF) og `nettsted.py` (elevsider). Den felles generatoren bygger temaet; lærerplaner og privat README publiseres ikke. Eksisterende begrepsbank brukes.
