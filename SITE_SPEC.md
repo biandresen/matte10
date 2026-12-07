@@ -87,3 +87,12 @@ Sett 6 under Blandet øving heter «Sett 6 - Øving i likninger» og ligger på 
 Hovedtemaet `koordinatsystem-og-funksjoner/index.html` har tre leksjoner à 60 minutter: koordinater og avlesing; fra regel til tabell og graf; trekanter og blandet repetisjon. Hver leksjon har oversikt, `leksjon.html` med teori og eksempler, `oppgaver.html`, `ovingsoppgaver/oppgaver.pdf` og `fasit/oving.html`. Oppgave- og fasitsidene bruker samme oppgavekilde og nummerering. Fasitene er frigitt etter uttrykkelig bestilling. Oppgave 1–4 er grunnoppgaver; oppgave 5 er valgfri ekstraøving.
 
 Kilder er `verktøy/koordinater/innhold.py` og `bygg.py`. Temaet inngår i felles generator og kontroll av offentlige filer. Figurene er lokale SVG-er; PDF-ene bruker de samme koordinatene. Den felles begrepsbanken, navigasjonen og fullskjermfunksjonen gjenbrukes. Prøven, lærerplanene og Word-dokumentene publiseres ikke som del av dette temaet.
+
+
+## Regnerekkefølge
+
+Hovedtemaet `regnerekkefolge/index.html` har én leksjon, `01-sammensatte-uttrykk`, med fem teorideler og 15 gjennomregnede eksempler. Temaet dekker regnerekkefølge, like prioriterte regnearter fra venstre mot høyre, fortegn, parenteser, potenser, kvadratrøtter, brøk og desimaltall.
+
+Leksjonsoversikten lenker til `leksjon.html`, utskriftsvennlig teori i `teori/leksjon.pdf`, `oppgaver.html`, `ovingsoppgaver/oppgaver.pdf`, `fasit/oving.html` og `fasit/fasit.pdf`. De 32 deloppgavene har samme nummerering og innhold på skjerm, papir og i fasit. Hele settet er en oppgavebank; et prioritert utvalg er oppgitt for én økt. Oppgaver og forklarte fasiter er frigitt etter lærerens uttrykkelige bestilling. Alt publisert teoriinnhold er egnet også for elever.
+
+Kilder: `verktøy/regnerekkefolge/innhold.py` og `bygg.py`, integrert i den felles elevgeneratoren. Kontroll: `kontroller.py` i samme mappe verifiserer alle regnesteg, uttrykkene på tvers av ressurser og PDF-ene. Felles navigasjon, begrepsbank og fokusmodus gjenbrukes.
