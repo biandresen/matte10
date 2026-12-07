@@ -79,3 +79,9 @@ Alle øktsider bruker felles navigasjon, begrepsbank og fullskjerm. Figurer er l
 ## Blandet øving fram til jul
 
 Hovedtemaet `blandet-oving/index.html` inneholder fem blandede sett, to mestringssjekker og målrettet øving. Hver ressurs har `index.html` med oppgavene, `fasit.html` med åpnefelt og forklarte svar, samt `oppgaver.pdf` og `fasit.pdf`. Oppgaver og fasiter er frigitt etter lærerens uttrykkelige bestilling. Kilder: `verktøy/juleoving/innhold.py`, `bygg.py` (PDF) og `nettsted.py` (elevsider). Den felles generatoren bygger temaet; lærerplaner og privat README publiseres ikke. Eksisterende begrepsbank brukes.
+
+## Koordinatsystem og funksjoner
+
+Hovedtemaet `koordinatsystem-og-funksjoner/index.html` har tre leksjoner à 60 minutter: koordinater og avlesing; fra regel til tabell og graf; trekanter og blandet repetisjon. Hver leksjon har oversikt, `leksjon.html` med teori og eksempler, `oppgaver.html`, `ovingsoppgaver/oppgaver.pdf` og `fasit/oving.html`. Oppgave- og fasitsidene bruker samme oppgavekilde og nummerering. Fasitene er frigitt etter uttrykkelig bestilling. Oppgave 1–4 er grunnoppgaver; oppgave 5 er valgfri ekstraøving.
+
+Kilder er `verktøy/koordinater/innhold.py` og `bygg.py`. Temaet inngår i felles generator og kontroll av offentlige filer. Figurene er lokale SVG-er; PDF-ene bruker de samme koordinatene. Den felles begrepsbanken, navigasjonen og fullskjermfunksjonen gjenbrukes. Prøven, lærerplanene og Word-dokumentene publiseres ikke som del av dette temaet.
